@@ -4,7 +4,7 @@ Projeto de análise de dados para acompanhar o desempenho de vendas de uma empre
 
 ## Dashboard
 
-![Dashboard de vendas](dashboard.png)
+![Dashboard de vendas](dashboard(1).png)
 
 ## Perguntas de negócio
 
